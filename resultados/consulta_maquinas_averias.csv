@@ -1,0 +1,16 @@
+﻿Aeropuerto;tipo_equipo;n_maquinas;n_averias;n_maquinas_con_averia
+APT-A;Cinta transportadora;12;7;6
+APT-A;Empujador (pushback);3;1;1
+APT-A;Escalera de pasajeros;7;3;1
+APT-A;Grupo de energía (GPU);8;5;3
+APT-A;Tractor de equipaje;13;11;7
+APT-B;Cinta transportadora;7;4;4
+APT-B;Empujador (pushback);5;1;1
+APT-B;Escalera de pasajeros;4;2;2
+APT-B;Grupo de energía (GPU);8;4;4
+APT-B;Tractor de equipaje;12;11;6
+APT-C;Cinta transportadora;6;7;5
+APT-C;Empujador (pushback);3;3;2
+APT-C;Escalera de pasajeros;2;2;1
+APT-C;Grupo de energía (GPU);5;2;2
+APT-C;Tractor de equipaje;9;8;5

@@ -1,0 +1,5 @@
+# Base generada por python/cargar.py
+data/*.duckdb
+data/*.duckdb.wal
+__pycache__/
+*.pyc
